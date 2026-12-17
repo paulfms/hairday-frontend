@@ -1,4 +1,5 @@
 import dayjs from "dayjs";
+import cancelIconUrl from "../../assets/cancel.svg";
 
 // Seleciona as sessões manhã, tarde e noite.
 const periodMorning = document.getElementById("period-morning")
@@ -27,7 +28,7 @@ export function schedulesShow({ dailySchedules }) {
             // Cria ícone de cancelar o agendamento.
             const cancelIcon = document.createElement("img")
             cancelIcon.classList.add("cancel-icon")
-            cancelIcon.setAttribute("src", "./src/assets/cancel.svg")
+            cancelIcon.setAttribute("src", cancelIconUrl)
             cancelIcon.setAttribute("alt", "Cancelar")
 
             // Adiciona o tempo, nome e ícone no item.
