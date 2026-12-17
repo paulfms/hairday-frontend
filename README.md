@@ -1,6 +1,6 @@
 # Hair Day
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-hairday-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/hairday-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ Choose a date and an available time, enter a client name, and book a salon appoi
 | [`src/services`](./src/services) | JavaScript services load, create, and cancel appointments. The local development server exposes the schedules collection on port 3333. |
 | [`src/services/browser-schedules.js`](./src/services/browser-schedules.js) | The static demo persists each slot in localStorage. Vite builds the site and Day.js handles calendar dates. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-hairday-frontend/blob/bcfc97a148e4da0357f3dd37fcfd0d8aabed6491/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/hairday-frontend/blob/bcfc97a148e4da0357f3dd37fcfd0d8aabed6491/README.md)
 
 ## How to test locally
 
