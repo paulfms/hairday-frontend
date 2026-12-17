@@ -4,6 +4,10 @@
 <h1 align="center"> Hair Day ✂️ </h1>
 <p align="center"> Criado no dia 20/06/2024 </p>
 
+[Abrir a demonstração no GitHub Pages](https://paulfms.github.io/projeto-hairday-frontend/)
+
+Na demonstração, os agendamentos ficam salvos no navegador de cada visitante. O GitHub Actions publica o site a cada alteração na `main` usando `npm run build -- --mode pages`.
+
 ## ☀️ Sobre
 O Projeto Hair Day do <b>MBA Fullstack Rocketseat</b>, tem como objetivo aplicar os conhecimentos avançados de Javascript aprendidos em aulas de forma prática.
 
