@@ -1,16 +1,7 @@
-const jsonServer = require("json-server");
-const server = jsonServer.create();
-const router = jsonServer.router("db.json");
-const middlewares = jsonServer.defaults();
-const port = process.env.PORT || 3001;
+const path = require("node:path")
+const { pathToFileURL } = require("node:url")
 
-// Print out the available routes
-console.log('Available Routes:');
-console.log(JSON.stringify(router.db.getState(), null, 2));
-
-server.use(middlewares);
-server.use(router);
-
-server.listen(port, () => {
-  console.log(`JSON Server is running on port ${port}`);
-});
+// Mantém a entrada usada por quem inicia o backend com node server.js.
+const cli = require.resolve("json-server/lib/bin.js")
+process.argv = [process.execPath, cli, path.join(__dirname, "db.json"), "--port", process.env.PORT || "3001"]
+import(pathToFileURL(cli).href)

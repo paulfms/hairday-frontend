@@ -27,14 +27,7 @@ O projeto segue os conceitos de:
 - Try Catch
 
 ## 🔔 Ferramentas e Pacotes instalados
-Nesse projeto foi utilizado para a construção do frontend e o server com os seguintes pacotes instalados:
-- json-server
-- Webpack
-- Webpack server
-- Babel
-- Dayjs
-- CSS loader
-- Style loader
+O Vite serve a página em desenvolvimento e gera os arquivos estáticos em `dist/`. O Day.js cuida das datas e o JSON Server disponibiliza a API local de agendamentos.
 
 ## 🌩️ Como startar a aplicação?
 Precisará ter o Node.js 22.23.3 LTS (versão definida em `.nvmrc`), o npm 10.9.9 que acompanha essa versão, o git e um editor de código que recomendo o Visual Studio Code (VScode).
