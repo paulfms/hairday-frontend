@@ -44,11 +44,13 @@ form.onsubmit = async (event) => {
         const id = new Date().getTime()
 
         // Faz o agendamento
-        await scheduleNew({
+        const saved = await scheduleNew({
             id,
             name,
             when
         })
+        if (!saved) return
+
         // Recarrega os agendamentos
         await schedulesDay()
 
